@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+
+# Testing
+.pytest_cache/
+
+# Project Specific Data (Ignore generated reports, keep the directory)
+data/reports/
